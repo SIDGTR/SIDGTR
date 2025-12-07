@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi there, I’m Sidharth 👋
+
+I’m a Computer Programming student based in Toronto, passionate about building real-world applications, learning new technologies, and improving every single day.
+I love working on full-stack web development, databases, and clean, efficient code.
 
 <!--
 **SIDGTR/SIDGTR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
