@@ -17,3 +17,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+##🚀 About Me
+
+🎓 Studied Computer Programming at Seneca College, Toronto
+
+💻 Interested in Web Development, Databases (SQL/Oracle), and Data Structures & Algorithms
+
+🔧 Currently improving my skills in JavaScript, React, Node.js, and Python
+
+##🛠️ Tech Stack
+
+Languages:
+C++ | Python | JavaScript | SQL | HTML | CSS
+
+Frameworks / Tools:
+Node.js | Express.js | React | Oracle SQL Developer | VS Code | Git | GitHub
+
+Databases:
+Oracle | MySQL | SQLite
